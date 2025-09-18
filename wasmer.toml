@@ -1,0 +1,13 @@
+[package]
+name = "rm"
+version = "0.1.0"
+entrypoint = "index.php"
+
+[dependencies]
+php = "*"
+
+[env]
+DB_HOST = "${{ env.db.fr-pari1.bengt.wasmernet.com }}"
+DB_USER = "${{ env.c0f9412a7dd18000ff573de79ff8 }}"
+DB_PASS = "${{ env.068cc0f9-412a-7fc6-8000-9f37de81934a }}"
+DB_NAME = "${{ env.rhms_db }}"
